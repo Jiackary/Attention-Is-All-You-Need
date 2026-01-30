@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# VS Code
+.vscode/
+
+# Project Artifacts
+opus_books_weights/
+weights/
+runs/
+train_loss.txt
+trainloss.png
+*.pt
+
+# Jupyter Checkpoints
+.ipynb_checkpoints/
